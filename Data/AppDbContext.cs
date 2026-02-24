@@ -98,8 +98,8 @@ namespace BackendApiExam.Data
                 {
                     Id = 1,
                     Name = "System Manager",
-                    Email = "jeet@gmail.com",
-                    Password = BCrypt.Net.BCrypt.HashPassword("jeet@123"),
+                    Email = "shubh@gmail.com",
+                    Password = BCrypt.Net.BCrypt.HashPassword("shubh@123"),
                     RoleId = 1,
                     CreatedAt = new DateTime(2024, 1, 1, 0, 0, 0, DateTimeKind.Utc)
                 }

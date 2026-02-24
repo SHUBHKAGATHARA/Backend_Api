@@ -150,7 +150,7 @@ namespace BackendApiExam.Migrations
             migrationBuilder.InsertData(
                 table: "Users",
                 columns: new[] { "Id", "CreatedAt", "Email", "Name", "Password", "RoleId" },
-                values: new object[] { 1, new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc), "jeet@gmail.com", "System Manager", "$2a$11$rG0hVX5hE0/8uY0scmhhGOWH4Ugt3jXiD4ytYDLXFzCJYUvbEodJG", 1 });
+                values: new object[] { 1, new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc), "shubh@gmail.com", "System Manager", "$2a$11$rG0hVX5hE0/8uY0scmhhGOWH4Ugt3jXiD4ytYDLXFzCJYUvbEodJG", 1 });
 
             migrationBuilder.CreateIndex(
                 name: "IX_Roles_Name",

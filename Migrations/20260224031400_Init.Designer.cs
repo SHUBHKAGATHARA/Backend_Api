@@ -217,7 +217,7 @@ namespace BackendApiExam.Migrations
                         {
                             Id = 1,
                             CreatedAt = new DateTime(2024, 1, 1, 0, 0, 0, 0, DateTimeKind.Utc),
-                            Email = "jeet@gmail.com",
+                            Email = "shubh@gmail.com",
                             Name = "System Manager",
                             Password = "$2a$11$rG0hVX5hE0/8uY0scmhhGOWH4Ugt3jXiD4ytYDLXFzCJYUvbEodJG",
                             RoleId = 1
